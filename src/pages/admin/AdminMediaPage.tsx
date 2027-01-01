@@ -680,7 +680,7 @@ export const AdminMediaPage: React.FC<{ mediaType: MediaType }> = ({ mediaType }
             setFilterCat(e.target.value);
             setPage(1);
           }}
-          className="input-field w-auto text-sm"
+          className="input-field w-full sm:w-auto text-sm"
         >
           <option value="all">All Categories</option>
           <option value="uncategorized">Uncategorised</option>
@@ -694,13 +694,13 @@ export const AdminMediaPage: React.FC<{ mediaType: MediaType }> = ({ mediaType }
             setFilterStatus(e.target.value);
             setPage(1);
           }}
-          className="input-field w-auto text-sm"
+          className="input-field w-full sm:w-auto text-sm"
         >
           <option value="all">All Status</option>
           <option value="published">Published</option>
           <option value="draft">Draft</option>
         </select>
-        <select value={sortBy} onChange={(e) => setSortBy(e.target.value as any)} className="input-field w-auto text-sm">
+        <select value={sortBy} onChange={(e) => setSortBy(e.target.value as any)} className="input-field w-full sm:w-auto text-sm">
           <option value="order">Custom Order</option>
           <option value="newest">Newest First</option>
           <option value="title">Title A–Z</option>
@@ -859,7 +859,7 @@ export const AdminMediaPage: React.FC<{ mediaType: MediaType }> = ({ mediaType }
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 items-start">
-              <div className="w-40 aspect-[4/3] rounded-xl overflow-hidden bg-black shrink-0 border border-white/10">
+              <div className="w-full sm:w-40 aspect-[4/3] rounded-xl overflow-hidden bg-black shrink-0 border border-white/10">
                 <img
                   src={
                     replacePosterFile

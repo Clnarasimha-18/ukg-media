@@ -16,12 +16,15 @@
     color: var(--brand-text);
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
   }
 
   body {
     background-color: var(--brand-primary);
     color: var(--brand-text);
-    overflow-x: hidden;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1, h2, h3, h4, .font-display {

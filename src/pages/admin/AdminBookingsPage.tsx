@@ -120,11 +120,11 @@ export const AdminBookingsPage: React.FC = () => {
             className="input-field pl-10 text-sm"
           />
         </div>
-        <select value={filterStatus} onChange={(e) => { setFilterStatus(e.target.value); setPage(1); }} className="input-field w-auto text-sm">
+        <select value={filterStatus} onChange={(e) => { setFilterStatus(e.target.value); setPage(1); }} className="input-field w-full sm:w-auto text-sm">
           <option value="all">All Statuses</option>
           {STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}
         </select>
-        <select value={sortBy} onChange={(e) => { setSortBy(e.target.value as any); setPage(1); }} className="input-field w-auto text-sm">
+        <select value={sortBy} onChange={(e) => { setSortBy(e.target.value as any); setPage(1); }} className="input-field w-full sm:w-auto text-sm">
           <option value="newest">Newest First</option>
           <option value="date_asc">Event Date Soonest</option>
           <option value="paid_desc">Highest Paid</option>

@@ -48,7 +48,7 @@ export const AboutPage: React.FC = () => {
       {/* Main Creator Profile Card */}
       <div className="grid grid-cols-1 lg:grid-cols-[400px_1fr] gap-10 lg:gap-14 items-start">
         <div className="space-y-4">
-          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#111114] aspect-[3/4] shadow-2xl">
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#111114] aspect-[3/4] max-h-[460px] lg:max-h-none w-full shadow-2xl">
             {branding.about_photo_url ? (
               <img
                 src={branding.about_photo_url}

@@ -54,7 +54,7 @@ export const HomePage: React.FC = () => {
   return (
     <div className="space-y-24 pb-24">
       {/* Cinematic Hero */}
-      <section className="relative min-h-[82vh] flex items-end overflow-hidden border-b border-white/[0.08]">
+      <section className="relative min-h-[70svh] sm:min-h-[82vh] flex items-end overflow-hidden border-b border-white/[0.08]">
         {heroBg ? (
           <img
             src={heroBg}

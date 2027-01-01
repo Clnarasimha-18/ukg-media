@@ -134,7 +134,7 @@ export const PhotographyPage: React.FC = () => {
                 loading="lazy"
                 className="w-full h-auto object-cover transition duration-500 group-hover:scale-[1.03]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-5">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-4 sm:p-5">
                 {photo.category_name && (
                   <span className="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--brand-accent)]">
                     {photo.category_name}
